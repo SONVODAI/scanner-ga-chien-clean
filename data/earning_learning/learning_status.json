@@ -1,17 +1,17 @@
 {
   "ok": true,
-  "last_learning_at": "2026-11-27T15:07:49Z",
-  "last_trade_date": "2026-11-27",
+  "last_learning_at": "2026-11-30T12:39:39Z",
+  "last_trade_date": "2026-11-30",
   "module_version": "4.0.0",
   "brain_generation": "GEN3_EXPERIENCE",
   "feature_version": "DECISION_CONTEXT_V1",
-  "observations_rows": 11806,
-  "outcomes_rows": 32844,
-  "knowledge_rows": 16066,
-  "lifecycle_rows": 11377,
-  "continuation_rows": 5524,
-  "pattern_snapshot_rows": 11806,
-  "pattern_history_rows": 40580,
-  "decision_archive_rows": 11806,
-  "verified_decisions_rows": 11377
+  "observations_rows": 11948,
+  "outcomes_rows": 33270,
+  "knowledge_rows": 16216,
+  "lifecycle_rows": 11519,
+  "continuation_rows": 5568,
+  "pattern_snapshot_rows": 11948,
+  "pattern_history_rows": 40722,
+  "decision_archive_rows": 11948,
+  "verified_decisions_rows": 11519
 }
