@@ -14,11 +14,82 @@
   "schema": "v2_research_row_store_manifest.v1",
   "schema_records": "v2_research_row_store.v1",
   "sidecar": {
-    "admission": [],
+    "admission": [
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|865c7baf4363037a",
+        "reason": null,
+        "symbol": "AGR"
+      },
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|27fb80d173a3b524",
+        "reason": null,
+        "symbol": "CTG"
+      },
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|1d8321294b2161e8",
+        "reason": null,
+        "symbol": "HPG"
+      },
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|590da9f773a40823",
+        "reason": null,
+        "symbol": "HUT"
+      },
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|8005087e704ed379",
+        "reason": null,
+        "symbol": "KBC"
+      },
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|eeffe76945ec1446",
+        "reason": null,
+        "symbol": "MWG"
+      },
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|a0d7b71836ada9a5",
+        "reason": null,
+        "symbol": "NVL"
+      },
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|66a1c1dd0b4572f1",
+        "reason": null,
+        "symbol": "PTB"
+      },
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|7dbe4f0e6ac341b8",
+        "reason": null,
+        "symbol": "TCX"
+      },
+      {
+        "candidate_first_seen_ts": "2026-11-30T12:40:54Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|457e1d4fb725a3e9",
+        "reason": null,
+        "symbol": "VTO"
+      }
+    ],
     "freeze_rows": 1192,
     "linked_current_rows": 0,
     "path": "research/live_candidate_v2_camera_sidecar/camera_sidecar.json",
-    "sha256": "b1905a8eb0c5290bf2c47dcb68dd535c4f46c9ad447ecc264a6441f40da5b37c",
+    "sha256": "3102e45cf8d66acc6659832227ec1e4cbc472b2168ebb46ea8c0d2f0c9467ced",
     "status": "PRESENT"
   },
   "sweetspot": {
