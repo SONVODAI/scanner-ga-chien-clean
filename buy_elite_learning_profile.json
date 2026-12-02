@@ -2,9 +2,9 @@
   "version": "BUY_ELITE_LEARNING_V3",
   "mode": "ACTIVE_LEARNING",
   "created_at": "2026-06-25 16:55:06",
-  "updated_at": "2026-12-01 20:13:48",
-  "completed_t5": 1672,
-  "baseline_winrate": 0.3768,
+  "updated_at": "2026-12-02 19:43:06",
+  "completed_t5": 1675,
+  "baseline_winrate": 0.3767,
   "min_completed_to_learn": 80,
   "min_feature_samples": 20,
   "note": "Đủ dữ liệu tối thiểu. Learning Engine đã bắt đầu tự chỉnh trọng số rất chậm.",
@@ -32,18 +32,18 @@
     "SPRING": {}
   },
   "insights": [
-    "Completed T+5: 1672",
+    "Completed T+5: 1675",
     "Baseline WinRate: 37.7%",
     "Average T+5: -1.05%",
     "market: good: n=1063, winrate=35.9%, baseline=37.7%, mult=0.992, blended=0.99",
-    "action: good: n=1662, winrate=37.7%, baseline=37.7%, mult=1.0, blended=0.999",
+    "action: good: n=1665, winrate=37.7%, baseline=37.7%, mult=1.0, blended=0.999",
     "storm: good: n=704, winrate=35.4%, baseline=37.7%, mult=0.99, blended=0.992",
-    "evo: good: n=1209, winrate=36.9%, baseline=37.7%, mult=0.996, blended=0.996",
-    "zone: good: n=1511, winrate=37.5%, baseline=37.7%, mult=0.999, blended=0.999",
-    "obv: good: n=1672, winrate=37.7%, baseline=37.7%, mult=1.0, blended=1.0",
+    "evo: good: n=1211, winrate=36.8%, baseline=37.7%, mult=0.996, blended=0.996",
+    "zone: good: n=1514, winrate=37.5%, baseline=37.7%, mult=0.999, blended=0.999",
+    "obv: good: n=1675, winrate=37.7%, baseline=37.7%, mult=1.0, blended=1.0",
     "dist_penalty: risk: n=31, winrate=48.4%, baseline=37.7%, mult=0.93, blended=0.932",
-    "Regime WINTER: n=609, winrate=40.7%, seasonal=1.008",
+    "Regime WINTER: n=612, winrate=40.7%, seasonal=1.008",
     "Regime NEUTRAL: n=1033, winrate=36.8%, seasonal=0.998"
   ],
-  "avg_t5_return": -1.046
+  "avg_t5_return": -1.047
 }
