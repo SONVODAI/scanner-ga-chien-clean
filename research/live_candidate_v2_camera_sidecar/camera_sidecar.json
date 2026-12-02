@@ -23,8 +23,8 @@
     "eligible_from"
   ],
   "session": "2026-12-02",
-  "observed_at": "2026-12-02T19:36:17.309537+07:00",
-  "generated_at": "2026-12-02T19:36:17.309537+07:00",
+  "observed_at": "2026-12-02T19:45:35.858445+07:00",
+  "generated_at": "2026-12-02T19:45:35.858445+07:00",
   "market_real": 2.4,
   "market_permission": "WATCHLIST - MARKET YẾU",
   "notes": [
@@ -9579,7 +9579,7 @@
       "symbol": "NHA",
       "session": "2026-12-02",
       "candidate_first_seen_ts": "2026-12-01T12:41:15Z",
-      "candidate_updated_ts": "2026-12-02T19:36:17.309537+07:00",
+      "candidate_updated_ts": "2026-12-02T19:45:35.858445+07:00",
       "eligible_from": "2026-12-02T09:15:00+07:00",
       "source": "market_aware_sweetspot",
       "nomination_source": "market_aware_sweetspot",
