@@ -3,16 +3,16 @@
   "name": "Mr.BOT PRO",
   "slogan": "Observe • Learn • Think • Evolve",
   "created_at": "2026-06-25 17:28:56",
-  "updated_at": "2026-12-02 19:53:39",
-  "age_days": 160,
+  "updated_at": "2026-12-03 19:52:18",
+  "age_days": 161,
   "bot_version_number": 4.991,
   "status": "THINKING",
   "personality": "PHÒNG THỦ",
   "confidence": 46.0,
   "experience": {
-    "observations": 20320,
-    "signals": 1721,
-    "completed_t5": 1675,
+    "observations": 20465,
+    "signals": 1724,
+    "completed_t5": 1679,
     "hypotheses": 2,
     "beliefs": 0,
     "reflections": 1,
@@ -26,7 +26,7 @@
     "Sẵn sàng thừa nhận sai khi dữ liệu chứng minh điều ngược lại.",
     "Học chậm, đổi chậm, tránh ảo tưởng AI."
   ],
-  "current_message": "Market REAL 2.4 < 6. Tôi chỉ lập watchlist (VPL, HVN, BAF), không đề xuất giải ngân thật. Kỷ luật quan trọng hơn cơ hội.",
+  "current_message": "Market REAL 1.9 < 6. Tôi chỉ lập watchlist (SBT, VPL, FOX), không đề xuất giải ngân thật. Kỷ luật quan trọng hơn cơ hội.",
   "proposals": [
     "Duy trì quyền phủ quyết của Market khi Market REAL < 6.",
     "Ưu tiên các giả thuyết đã qua phản biện; giảm vai trò giả thuyết bị dữ liệu bác bỏ."
@@ -38,15 +38,6 @@
     "Niềm tin nào cần bị kiểm tra lại?"
   ],
   "evolution_log": [
-    {
-      "time": "2026-10-30 00:10:01",
-      "status": "THINKING",
-      "personality": "CÂN BẰNG",
-      "confidence": 46.0,
-      "completed_t5": 1268,
-      "market_real": 6.2,
-      "message": "Tôi đã đủ dữ liệu tối thiểu để học chậm. Hiện tôi ưu tiên kiểm chứng giả thuyết hơn là thay đổi mạnh trọng số."
-    },
     {
       "time": "2026-10-30 22:27:21",
       "status": "THINKING",
@@ -757,6 +748,15 @@
       "completed_t5": 1675,
       "market_real": 2.4,
       "message": "Market REAL 2.4 < 6. Tôi chỉ lập watchlist (VPL, HVN, BAF), không đề xuất giải ngân thật. Kỷ luật quan trọng hơn cơ hội."
+    },
+    {
+      "time": "2026-12-03 19:52:18",
+      "status": "THINKING",
+      "personality": "PHÒNG THỦ",
+      "confidence": 46.0,
+      "completed_t5": 1679,
+      "market_real": 1.9,
+      "message": "Market REAL 1.9 < 6. Tôi chỉ lập watchlist (SBT, VPL, FOX), không đề xuất giải ngân thật. Kỷ luật quan trọng hơn cơ hội."
     }
   ]
 }
