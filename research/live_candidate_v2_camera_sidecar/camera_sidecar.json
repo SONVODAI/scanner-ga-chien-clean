@@ -23,8 +23,8 @@
     "eligible_from"
   ],
   "session": "2026-12-04",
-  "observed_at": "2026-12-04T12:51:32.261394+07:00",
-  "generated_at": "2026-12-04T12:51:32.261394+07:00",
+  "observed_at": "2026-12-04T12:55:57.679702+07:00",
+  "generated_at": "2026-12-04T12:55:57.679702+07:00",
   "market_real": 1.8,
   "market_permission": "WATCHLIST - MARKET YẾU",
   "notes": [
@@ -9579,7 +9579,7 @@
       "symbol": "CII",
       "session": "2026-12-04",
       "candidate_first_seen_ts": "2026-12-03T12:52:02Z",
-      "candidate_updated_ts": "2026-12-04T12:51:32.261394+07:00",
+      "candidate_updated_ts": "2026-12-04T12:55:57.679702+07:00",
       "eligible_from": "2026-12-04T09:15:00+07:00",
       "source": "market_aware_sweetspot",
       "nomination_source": "market_aware_sweetspot",
