@@ -14,19 +14,11 @@
   "schema": "v2_research_row_store_manifest.v1",
   "schema_records": "v2_research_row_store.v1",
   "sidecar": {
-    "admission": [
-      {
-        "candidate_first_seen_ts": "2026-12-03T12:52:02Z",
-        "classification": "EXISTING_OBSERVATION",
-        "identity_id": "sweet|66af9d024179aae7",
-        "reason": null,
-        "symbol": "CII"
-      }
-    ],
+    "admission": [],
     "freeze_rows": 1192,
     "linked_current_rows": 0,
     "path": "research/live_candidate_v2_camera_sidecar/camera_sidecar.json",
-    "sha256": "1f3c612dc5b0b237b59361c6eedeca2e4fb829595798f2abc7d8b0c904de2853",
+    "sha256": "49737c7aea225d3333ecd87d5085f33d21c90d07388aef6f20a23b4f0e1203d4",
     "status": "PRESENT"
   },
   "sweetspot": {
