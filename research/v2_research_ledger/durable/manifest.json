@@ -9,7 +9,7 @@
     "detail": "The 1055-row research panel file is not in the repository.",
     "status": "UNAVAILABLE"
   },
-  "identity_count": 1470,
+  "identity_count": 1471,
   "link_count": 131,
   "schema": "v2_research_row_store_manifest.v1",
   "schema_records": "v2_research_row_store.v1",
@@ -18,13 +18,13 @@
     "freeze_rows": 1192,
     "linked_current_rows": 0,
     "path": "research/live_candidate_v2_camera_sidecar/camera_sidecar.json",
-    "sha256": "03247c2421d337d288d4540650c95eb9f111e605d60f75db1251d058a0dc75ea",
+    "sha256": "c0bdd62a898b7733e55862f721720324dda1b11e59199acbeba5e1f2c5479910",
     "status": "PRESENT"
   },
   "sweetspot": {
     "path": "data/earning_learning/market_aware_sweetspot_observer_ledger.csv",
-    "rows": 278,
-    "sha256": "c06fa80ceba12f2aa03c439cf1c8f76a04c3620c8c40afb6ced1f6ccbeb8315b",
+    "rows": 279,
+    "sha256": "705fc367a89980a2be6cbef72e64cbe14b8c1dee2a006e2458e055a0823e6486",
     "status": "PRESENT"
   },
   "t_plus_recomputed": false
