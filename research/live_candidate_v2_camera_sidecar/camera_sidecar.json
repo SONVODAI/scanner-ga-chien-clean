@@ -23,9 +23,9 @@
     "eligible_from"
   ],
   "session": "2026-12-10",
-  "observed_at": "2026-12-10T10:15:08.072361+07:00",
-  "generated_at": "2026-12-10T10:15:08.072361+07:00",
-  "market_real": 3.8,
+  "observed_at": "2026-12-10T19:40:41.579256+07:00",
+  "generated_at": "2026-12-10T19:40:41.579256+07:00",
+  "market_real": 4.3,
   "market_permission": "WATCHLIST - MARKET YẾU",
   "notes": [
     "Candidate != BUY.",
@@ -9579,7 +9579,7 @@
       "symbol": "HHS",
       "session": "2026-12-10",
       "candidate_first_seen_ts": "2026-12-09T12:48:52Z",
-      "candidate_updated_ts": "2026-12-10T10:15:08.072361+07:00",
+      "candidate_updated_ts": "2026-12-10T19:40:41.579256+07:00",
       "eligible_from": "2026-12-10T09:15:00+07:00",
       "source": "market_aware_sweetspot",
       "nomination_source": "market_aware_sweetspot",
@@ -9596,7 +9596,7 @@
       "nomination_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "candidate_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "elite_buy_grade": "",
-      "market_real": 3.8,
+      "market_real": 4.3,
       "market_permission": "WATCHLIST - MARKET YẾU",
       "provenance": [
         {
