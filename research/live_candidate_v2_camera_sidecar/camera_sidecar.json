@@ -22,9 +22,9 @@
     "status",
     "eligible_from"
   ],
-  "session": "2026-12-09",
-  "observed_at": "2026-12-09T22:45:15.645916+07:00",
-  "generated_at": "2026-12-09T22:45:15.645916+07:00",
+  "session": "2026-12-10",
+  "observed_at": "2026-12-10T08:19:48.095313+07:00",
+  "generated_at": "2026-12-10T08:19:48.095313+07:00",
   "market_real": 4.1,
   "market_permission": "WATCHLIST - MARKET YẾU",
   "notes": [
@@ -9576,10 +9576,10 @@
   "rows": [],
   "brain_b": {
     "source": "market_aware_sweetspot",
-    "status": "UNAVAILABLE",
-    "session": "2026-12-09",
-    "predecessor": "2026-12-08",
-    "reason": "PREDECESSOR_SWEET_FREEZE_MISSING",
+    "status": "NOT_TRADING_SESSION",
+    "session": "2026-12-10",
+    "predecessor": "",
+    "reason": "T_NOT_VNINDEX_TRADING_SESSION",
     "n_nominations": 0
   }
 }
