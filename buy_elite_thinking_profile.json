@@ -2,25 +2,25 @@
   "version": "BUY_ELITE_THINKING_V3_1",
   "mode": "THINKING",
   "created_at": "2026-06-25 17:13:04",
-  "updated_at": "2026-12-10 19:48:40",
-  "completed_t5": 1694,
+  "updated_at": "2026-12-12 13:57:05",
+  "completed_t5": 1702,
   "baseline_winrate": 0.3766,
   "observation": {
-    "date": "2026-12-10",
-    "time": "19:48:40",
-    "market_real": 4.3,
-    "market_forecast": 0.2,
+    "date": "2026-12-12",
+    "time": "13:57:05",
+    "market_real": 3.6,
+    "market_forecast": 0.0,
     "regime": "🔴 MÙA ĐÔNG",
     "regime_note": "Market yếu: chỉ lập watchlist, chưa giải ngân thật.",
-    "signals_today": 13,
-    "top_watch": "SBT, IDC, DRI",
-    "avg_winprob": 41.8,
-    "avg_elite_score": 35.8,
-    "high_consensus_count": 2
+    "signals_today": 14,
+    "top_watch": "SBT, KBC, BFC",
+    "avg_winprob": 42.2,
+    "avg_elite_score": 36.1,
+    "high_consensus_count": 1
   },
   "hypotheses": [
     "🟡 Market REAL >= 8: n=296, WinRate=25.0%, AvgT+5=-1.97, lệch baseline -12.7% → GIẢ THUYẾT MẠNH",
-    "🟠 Storm >= 15: n=148, WinRate=30.4%, AvgT+5=-0.95, lệch baseline -7.3% → GIẢ THUYẾT"
+    "🟠 Storm >= 15: n=150, WinRate=30.7%, AvgT+5=-0.94, lệch baseline -7.0% → GIẢ THUYẾT"
   ],
   "beliefs": [],
   "reflections": [
@@ -28,19 +28,19 @@
   ],
   "current_thought": "🟡 Market REAL >= 8: n=296, WinRate=25.0%, AvgT+5=-1.97, lệch baseline -12.7% → GIẢ THUYẾT MẠNH",
   "note": "Thinking Engine V3.1 đang ở chế độ THINKING. Baseline WinRate T+5 = 37.7%, Avg T+5 = -1.05%. Bot phân biệt rõ Quan sát / Giả thuyết / Niềm tin và luôn tự phản biện.",
-  "avg_t5_return": -1.046,
+  "avg_t5_return": -1.055,
   "observations": [
     "⚪ Break trong Mùa Xuân: n=1, WinRate=0.0%, AvgT+5=-3.38, lệch baseline -37.7% → QUAN SÁT",
     "⚪ Storm trong Mùa Xuân: n=11, WinRate=9.1%, AvgT+5=-3.64, lệch baseline -28.6% → QUAN SÁT",
     "⚪ Persistence >= 5.0: n=69, WinRate=43.5%, AvgT+5=-0.56, lệch baseline 5.8% → QUAN SÁT",
     "⚪ RSI > 72: n=14, WinRate=42.9%, AvgT+5=-0.19, lệch baseline 5.2% → QUAN SÁT",
     "⚪ Nhóm Break: n=12, WinRate=41.7%, AvgT+5=2.39, lệch baseline 4.0% → QUAN SÁT",
-    "⚪ Market REAL < 6: n=631, WinRate=40.6%, AvgT+5=-1.1, lệch baseline 2.9% → QUAN SÁT",
-    "⚪ Có Storm xác nhận: n=709, WinRate=35.4%, AvgT+5=-1.4, lệch baseline -2.3% → QUAN SÁT",
+    "⚪ Market REAL < 6: n=639, WinRate=40.5%, AvgT+5=-1.13, lệch baseline 2.9% → QUAN SÁT",
+    "⚪ Có Storm xác nhận: n=712, WinRate=35.4%, AvgT+5=-1.4, lệch baseline -2.3% → QUAN SÁT",
     "⚪ Xa EMA9 >4%: n=15, WinRate=40.0%, AvgT+5=2.13, lệch baseline 2.3% → QUAN SÁT",
-    "⚪ RSI 55-65: n=1041, WinRate=35.6%, AvgT+5=-1.41, lệch baseline -2.0% → QUAN SÁT",
+    "⚪ RSI 55-65: n=1046, WinRate=35.6%, AvgT+5=-1.42, lệch baseline -2.1% → QUAN SÁT",
     "⚪ Market REAL >= 6: n=1063, WinRate=35.9%, AvgT+5=-1.01, lệch baseline -1.7% → QUAN SÁT",
-    "⚪ Storm trong Mùa Đông: n=339, WinRate=36.0%, AvgT+5=-1.66, lệch baseline -1.7% → QUAN SÁT",
-    "⚪ Nhóm Pull: n=833, WinRate=36.6%, AvgT+5=-1.28, lệch baseline -1.0% → QUAN SÁT"
+    "⚪ Storm trong Mùa Đông: n=342, WinRate=36.0%, AvgT+5=-1.67, lệch baseline -1.7% → QUAN SÁT",
+    "⚪ Nhóm Pull: n=839, WinRate=36.6%, AvgT+5=-1.28, lệch baseline -1.1% → QUAN SÁT"
   ]
 }
