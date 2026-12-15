@@ -23,9 +23,9 @@
     "eligible_from"
   ],
   "session": "2026-12-15",
-  "observed_at": "2026-12-15T14:57:18.111010+07:00",
-  "generated_at": "2026-12-15T14:57:18.111010+07:00",
-  "market_real": 4.2,
+  "observed_at": "2026-12-15T20:52:33.010567+07:00",
+  "generated_at": "2026-12-15T20:52:33.010567+07:00",
+  "market_real": 4.3,
   "market_permission": "WATCHLIST - MARKET YẾU",
   "notes": [
     "Candidate != BUY.",
@@ -9579,7 +9579,7 @@
       "symbol": "BSR",
       "session": "2026-12-15",
       "candidate_first_seen_ts": "2026-12-14T13:12:00Z",
-      "candidate_updated_ts": "2026-12-15T14:57:18.111010+07:00",
+      "candidate_updated_ts": "2026-12-15T20:52:33.010567+07:00",
       "eligible_from": "2026-12-15T09:15:00+07:00",
       "source": "market_aware_sweetspot",
       "nomination_source": "market_aware_sweetspot",
@@ -9596,7 +9596,7 @@
       "nomination_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "candidate_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "elite_buy_grade": "",
-      "market_real": 4.2,
+      "market_real": 4.3,
       "market_permission": "WATCHLIST - MARKET YẾU",
       "provenance": [
         {
@@ -9656,7 +9656,7 @@
       "symbol": "HHS",
       "session": "2026-12-15",
       "candidate_first_seen_ts": "2026-12-14T13:12:00Z",
-      "candidate_updated_ts": "2026-12-15T14:57:18.111010+07:00",
+      "candidate_updated_ts": "2026-12-15T20:52:33.010567+07:00",
       "eligible_from": "2026-12-15T09:15:00+07:00",
       "source": "market_aware_sweetspot",
       "nomination_source": "market_aware_sweetspot",
@@ -9673,7 +9673,7 @@
       "nomination_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "candidate_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "elite_buy_grade": "",
-      "market_real": 4.2,
+      "market_real": 4.3,
       "market_permission": "WATCHLIST - MARKET YẾU",
       "provenance": [
         {
@@ -9733,7 +9733,7 @@
       "symbol": "NLG",
       "session": "2026-12-15",
       "candidate_first_seen_ts": "2026-12-14T13:12:00Z",
-      "candidate_updated_ts": "2026-12-15T14:57:18.111010+07:00",
+      "candidate_updated_ts": "2026-12-15T20:52:33.010567+07:00",
       "eligible_from": "2026-12-15T09:15:00+07:00",
       "source": "market_aware_sweetspot",
       "nomination_source": "market_aware_sweetspot",
@@ -9750,7 +9750,7 @@
       "nomination_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "candidate_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "elite_buy_grade": "",
-      "market_real": 4.2,
+      "market_real": 4.3,
       "market_permission": "WATCHLIST - MARKET YẾU",
       "provenance": [
         {
@@ -9810,7 +9810,7 @@
       "symbol": "PVB",
       "session": "2026-12-15",
       "candidate_first_seen_ts": "2026-12-14T13:12:00Z",
-      "candidate_updated_ts": "2026-12-15T14:57:18.111010+07:00",
+      "candidate_updated_ts": "2026-12-15T20:52:33.010567+07:00",
       "eligible_from": "2026-12-15T09:15:00+07:00",
       "source": "market_aware_sweetspot",
       "nomination_source": "market_aware_sweetspot",
@@ -9827,7 +9827,7 @@
       "nomination_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "candidate_reason": "SWEET OBSERVE RS5=-10 → -5 | RS10=< -10 | RSI14=< 30",
       "elite_buy_grade": "",
-      "market_real": 4.2,
+      "market_real": 4.3,
       "market_permission": "WATCHLIST - MARKET YẾU",
       "provenance": [
         {
