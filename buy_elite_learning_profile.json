@@ -2,9 +2,9 @@
   "version": "BUY_ELITE_LEARNING_V3",
   "mode": "ACTIVE_LEARNING",
   "created_at": "2026-06-25 16:55:06",
-  "updated_at": "2026-12-15 21:00:32",
-  "completed_t5": 1708,
-  "baseline_winrate": 0.377,
+  "updated_at": "2026-12-16 21:12:41",
+  "completed_t5": 1711,
+  "baseline_winrate": 0.3776,
   "min_completed_to_learn": 80,
   "min_feature_samples": 20,
   "note": "Đủ dữ liệu tối thiểu. Learning Engine đã bắt đầu tự chỉnh trọng số rất chậm.",
@@ -32,18 +32,18 @@
     "SPRING": {}
   },
   "insights": [
-    "Completed T+5: 1708",
-    "Baseline WinRate: 37.7%",
-    "Average T+5: -1.05%",
-    "market: good: n=1063, winrate=35.9%, baseline=37.7%, mult=0.992, blended=0.991",
-    "action: good: n=1698, winrate=37.8%, baseline=37.7%, mult=1.0, blended=0.999",
-    "storm: good: n=716, winrate=35.3%, baseline=37.7%, mult=0.989, blended=0.991",
-    "evo: good: n=1232, winrate=36.7%, baseline=37.7%, mult=0.995, blended=0.996",
-    "zone: good: n=1547, winrate=37.6%, baseline=37.7%, mult=0.999, blended=0.999",
-    "obv: good: n=1708, winrate=37.7%, baseline=37.7%, mult=1.0, blended=1.0",
-    "dist_penalty: risk: n=31, winrate=48.4%, baseline=37.7%, mult=0.931, blended=0.932",
-    "Regime WINTER: n=645, winrate=40.6%, seasonal=1.007",
+    "Completed T+5: 1711",
+    "Baseline WinRate: 37.8%",
+    "Average T+5: -1.06%",
+    "market: good: n=1063, winrate=35.9%, baseline=37.8%, mult=0.992, blended=0.991",
+    "action: good: n=1701, winrate=37.8%, baseline=37.8%, mult=1.0, blended=0.999",
+    "storm: good: n=718, winrate=35.5%, baseline=37.8%, mult=0.99, blended=0.991",
+    "evo: good: n=1234, winrate=36.7%, baseline=37.8%, mult=0.995, blended=0.996",
+    "zone: good: n=1550, winrate=37.6%, baseline=37.8%, mult=0.999, blended=0.999",
+    "obv: good: n=1711, winrate=37.8%, baseline=37.8%, mult=1.0, blended=1.0",
+    "dist_penalty: risk: n=31, winrate=48.4%, baseline=37.8%, mult=0.931, blended=0.932",
+    "Regime WINTER: n=648, winrate=40.7%, seasonal=1.007",
     "Regime NEUTRAL: n=1033, winrate=36.8%, seasonal=0.998"
   ],
-  "avg_t5_return": -1.05
+  "avg_t5_return": -1.057
 }
