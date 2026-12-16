@@ -9,37 +9,30 @@
     "detail": "The 1055-row research panel file is not in the repository.",
     "status": "UNAVAILABLE"
   },
-  "identity_count": 1478,
+  "identity_count": 1480,
   "link_count": 131,
   "schema": "v2_research_row_store_manifest.v1",
   "schema_records": "v2_research_row_store.v1",
   "sidecar": {
     "admission": [
       {
-        "candidate_first_seen_ts": "2026-12-14T13:12:00Z",
+        "candidate_first_seen_ts": "2026-12-15T14:00:26Z",
         "classification": "EXISTING_OBSERVATION",
-        "identity_id": "sweet|11f1f0c4c0933ce4",
+        "identity_id": "sweet|376272caac948552",
         "reason": null,
         "symbol": "BSR"
       },
       {
-        "candidate_first_seen_ts": "2026-12-14T13:12:00Z",
+        "candidate_first_seen_ts": "2026-12-15T14:00:26Z",
         "classification": "EXISTING_OBSERVATION",
-        "identity_id": "sweet|578d992ea5e4676d",
-        "reason": null,
-        "symbol": "HHS"
-      },
-      {
-        "candidate_first_seen_ts": "2026-12-14T13:12:00Z",
-        "classification": "EXISTING_OBSERVATION",
-        "identity_id": "sweet|48a1230573c218bb",
+        "identity_id": "sweet|5dbffee74a645bae",
         "reason": null,
         "symbol": "NLG"
       },
       {
-        "candidate_first_seen_ts": "2026-12-14T13:12:00Z",
+        "candidate_first_seen_ts": "2026-12-15T14:00:26Z",
         "classification": "EXISTING_OBSERVATION",
-        "identity_id": "sweet|1e0fc8e5f4a53a14",
+        "identity_id": "sweet|7abceee3bb76aeed",
         "reason": null,
         "symbol": "PVB"
       }
@@ -47,13 +40,13 @@
     "freeze_rows": 1192,
     "linked_current_rows": 0,
     "path": "research/live_candidate_v2_camera_sidecar/camera_sidecar.json",
-    "sha256": "77fe94d210283231f323e0e70e9a95c4d16d0eed213e6c47ac8e5b92dbffb88f",
+    "sha256": "55f39488d2753b8f7771554a80a2bf22c5672f5063784a5d52262d576386ddd2",
     "status": "PRESENT"
   },
   "sweetspot": {
     "path": "data/earning_learning/market_aware_sweetspot_observer_ledger.csv",
-    "rows": 286,
-    "sha256": "a7c0fb07105cd950487fcc08dfbe374a588b991e6f1c2625f200f076032b023a",
+    "rows": 288,
+    "sha256": "aa80e8832af139432bf90d9bd60619ded771e619d9d8518b9531f3f90af131c1",
     "status": "PRESENT"
   },
   "t_plus_recomputed": false
