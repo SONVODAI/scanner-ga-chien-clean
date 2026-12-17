@@ -23,8 +23,8 @@
     "eligible_from"
   ],
   "session": "2026-12-17",
-  "observed_at": "2026-12-17T20:21:46.581974+07:00",
-  "generated_at": "2026-12-17T20:21:46.581974+07:00",
+  "observed_at": "2026-12-17T20:28:36.558741+07:00",
+  "generated_at": "2026-12-17T20:28:36.558741+07:00",
   "market_real": 4.1,
   "market_permission": "WATCHLIST - MARKET YẾU",
   "notes": [
@@ -9579,7 +9579,7 @@
       "symbol": "BSR",
       "session": "2026-12-17",
       "candidate_first_seen_ts": "2026-12-16T14:12:34Z",
-      "candidate_updated_ts": "2026-12-17T20:21:46.581974+07:00",
+      "candidate_updated_ts": "2026-12-17T20:28:36.558741+07:00",
       "eligible_from": "2026-12-17T09:15:00+07:00",
       "source": "market_aware_sweetspot",
       "nomination_source": "market_aware_sweetspot",
@@ -9656,7 +9656,7 @@
       "symbol": "HHS",
       "session": "2026-12-17",
       "candidate_first_seen_ts": "2026-12-16T14:12:34Z",
-      "candidate_updated_ts": "2026-12-17T20:21:46.581974+07:00",
+      "candidate_updated_ts": "2026-12-17T20:28:36.558741+07:00",
       "eligible_from": "2026-12-17T09:15:00+07:00",
       "source": "market_aware_sweetspot",
       "nomination_source": "market_aware_sweetspot",
