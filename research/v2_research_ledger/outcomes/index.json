@@ -307,6 +307,20 @@
       },
       "path": "generations/2026-12-18_8df28cbe581a_1affc68376cd.json",
       "reference_sha256": "1affc68376cd0266defe50ec6da60b24f6732e0201fd83f59998dfbdcf6036f1"
+    },
+    {
+      "as_of": "2026-12-21",
+      "calculation_version": "ledger_forward.v1",
+      "generation_id": "2026-12-21_79a387a49067_bd7d71469c51",
+      "identity_count": 1485,
+      "ledger_hashes": {
+        "conflicts.jsonl": "ed13a4a6b9b66017993f85471137b04b9fa536dd950b6dfd93c4e1f07d4db82d",
+        "identities.jsonl": "c8c11e35be838a11efe8aa88458bd9e4148597b0dc1a4958ad4660f00df926af",
+        "links.jsonl": "377ff151d96c290c062efdfe32118b02d49efaaa30c98d5871fe6ac5b1fd2ec4",
+        "manifest.json": "c811dc49a8486549b8e6fdbb67d4cb44892a5102262595fe444a80198ffa9371"
+      },
+      "path": "generations/2026-12-21_79a387a49067_bd7d71469c51.json",
+      "reference_sha256": "bd7d71469c51dee0512257f99e72361c7399cf2e9c4b7c5fcc5ecec160f367f7"
     }
   ],
   "schema": "v2_research_forward_index.v1"
