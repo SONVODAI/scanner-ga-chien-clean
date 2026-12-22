@@ -9,22 +9,51 @@
     "detail": "The 1055-row research panel file is not in the repository.",
     "status": "UNAVAILABLE"
   },
-  "identity_count": 1485,
+  "identity_count": 1492,
   "link_count": 131,
   "schema": "v2_research_row_store_manifest.v1",
   "schema_records": "v2_research_row_store.v1",
   "sidecar": {
-    "admission": [],
+    "admission": [
+      {
+        "candidate_first_seen_ts": "2026-12-21T14:38:32Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|3806aaee35757e02",
+        "reason": null,
+        "symbol": "DIG"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-21T14:38:32Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|fca503c1c3623945",
+        "reason": null,
+        "symbol": "DXG"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-21T14:38:32Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|247baea84cdb6949",
+        "reason": null,
+        "symbol": "MCH"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-21T14:38:32Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|dafc363e3cb7f758",
+        "reason": null,
+        "symbol": "NLG"
+      }
+    ],
     "freeze_rows": 1192,
     "linked_current_rows": 0,
     "path": "research/live_candidate_v2_camera_sidecar/camera_sidecar.json",
-    "sha256": "983ade2de7024494b0a14147ccf2b2ca9f1ff6952e2f9afffec8b31e649728f4",
+    "sha256": "0ac3f8ec99b16939ea5a1cc9eb5720c610453c9cad60f5159449a7ced5dd05a2",
     "status": "PRESENT"
   },
   "sweetspot": {
     "path": "data/earning_learning/market_aware_sweetspot_observer_ledger.csv",
-    "rows": 293,
-    "sha256": "d4fce1d595add1d53974a0f901713159731dab1c0cd980ef26c9e5dc38424bba",
+    "rows": 300,
+    "sha256": "1e5f985a6123a3de2b661a0ce022bf860d3ee4b235c824ef70bda623bf217db4",
     "status": "PRESENT"
   },
   "t_plus_recomputed": false
