@@ -9,51 +9,72 @@
     "detail": "The 1055-row research panel file is not in the repository.",
     "status": "UNAVAILABLE"
   },
-  "identity_count": 1492,
+  "identity_count": 1508,
   "link_count": 131,
   "schema": "v2_research_row_store_manifest.v1",
   "schema_records": "v2_research_row_store.v1",
   "sidecar": {
     "admission": [
       {
-        "candidate_first_seen_ts": "2026-12-21T14:38:32Z",
+        "candidate_first_seen_ts": "2026-12-22T12:44:10Z",
         "classification": "EXISTING_OBSERVATION",
-        "identity_id": "sweet|3806aaee35757e02",
+        "identity_id": "sweet|bad5c7076afcb0d3",
         "reason": null,
-        "symbol": "DIG"
+        "symbol": "CII"
       },
       {
-        "candidate_first_seen_ts": "2026-12-21T14:38:32Z",
+        "candidate_first_seen_ts": "2026-12-22T12:44:10Z",
         "classification": "EXISTING_OBSERVATION",
-        "identity_id": "sweet|fca503c1c3623945",
+        "identity_id": "sweet|9e3761d93f12e52b",
         "reason": null,
-        "symbol": "DXG"
+        "symbol": "DCM"
       },
       {
-        "candidate_first_seen_ts": "2026-12-21T14:38:32Z",
+        "candidate_first_seen_ts": "2026-12-22T12:44:10Z",
         "classification": "EXISTING_OBSERVATION",
-        "identity_id": "sweet|247baea84cdb6949",
+        "identity_id": "sweet|f538779ed688175d",
         "reason": null,
-        "symbol": "MCH"
+        "symbol": "FCN"
       },
       {
-        "candidate_first_seen_ts": "2026-12-21T14:38:32Z",
+        "candidate_first_seen_ts": "2026-12-22T12:44:10Z",
         "classification": "EXISTING_OBSERVATION",
-        "identity_id": "sweet|dafc363e3cb7f758",
+        "identity_id": "sweet|6542a9b4bd917ed7",
         "reason": null,
-        "symbol": "NLG"
+        "symbol": "MML"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-22T12:44:10Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|294d23ae1e943c0f",
+        "reason": null,
+        "symbol": "MSN"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-22T12:44:10Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|4b90857fa27a02a0",
+        "reason": null,
+        "symbol": "VCI"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-22T12:44:10Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|fab3236e3841fa74",
+        "reason": null,
+        "symbol": "VDS"
       }
     ],
     "freeze_rows": 1192,
     "linked_current_rows": 0,
     "path": "research/live_candidate_v2_camera_sidecar/camera_sidecar.json",
-    "sha256": "0ac3f8ec99b16939ea5a1cc9eb5720c610453c9cad60f5159449a7ced5dd05a2",
+    "sha256": "4166e94ad48e3447a4a12098ff421f6ca72e8f27984b6084852bf24fc832d60d",
     "status": "PRESENT"
   },
   "sweetspot": {
     "path": "data/earning_learning/market_aware_sweetspot_observer_ledger.csv",
-    "rows": 300,
-    "sha256": "1e5f985a6123a3de2b661a0ce022bf860d3ee4b235c824ef70bda623bf217db4",
+    "rows": 316,
+    "sha256": "978a6aebb46b9e9fabc1dbf40da3ed401dae8a9282e21b7c7d39ed1e8408738f",
     "status": "PRESENT"
   },
   "t_plus_recomputed": false
