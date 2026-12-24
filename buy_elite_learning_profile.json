@@ -2,48 +2,48 @@
   "version": "BUY_ELITE_LEARNING_V3",
   "mode": "ACTIVE_LEARNING",
   "created_at": "2026-06-25 16:55:06",
-  "updated_at": "2026-12-23 19:44:59",
-  "completed_t5": 1759,
-  "baseline_winrate": 0.3752,
+  "updated_at": "2026-12-24 08:20:23",
+  "completed_t5": 1769,
+  "baseline_winrate": 0.3731,
   "min_completed_to_learn": 80,
   "min_feature_samples": 20,
   "note": "Đủ dữ liệu tối thiểu. Learning Engine đã bắt đầu tự chỉnh trọng số rất chậm.",
   "multipliers": {
-    "market": 0.991,
+    "market": 0.992,
     "action": 0.999,
     "storm": 0.991,
     "evo": 0.996,
     "zone": 0.999,
     "obv": 1.0,
     "rsi_penalty": 1.0,
-    "dist_penalty": 0.931
+    "dist_penalty": 0.93
   },
   "regime_multipliers": {
     "WINTER": {
-      "action": 1.006,
-      "storm": 1.006,
-      "zone": 0.994
+      "action": 1.005,
+      "storm": 1.005,
+      "zone": 0.995
     },
     "NEUTRAL": {
-      "action": 0.998,
-      "storm": 0.998,
-      "zone": 1.002
+      "action": 0.999,
+      "storm": 0.999,
+      "zone": 1.001
     },
     "SPRING": {}
   },
   "insights": [
-    "Completed T+5: 1759",
-    "Baseline WinRate: 37.5%",
-    "Average T+5: -1.07%",
-    "market: good: n=1063, winrate=35.9%, baseline=37.5%, mult=0.993, blended=0.991",
-    "action: good: n=1749, winrate=37.6%, baseline=37.5%, mult=1.0, blended=0.999",
-    "storm: good: n=737, winrate=35.0%, baseline=37.5%, mult=0.989, blended=0.991",
-    "evo: good: n=1266, winrate=36.6%, baseline=37.5%, mult=0.996, blended=0.996",
-    "zone: good: n=1598, winrate=37.4%, baseline=37.5%, mult=0.999, blended=0.999",
-    "obv: good: n=1759, winrate=37.5%, baseline=37.5%, mult=1.0, blended=1.0",
-    "dist_penalty: risk: n=31, winrate=48.4%, baseline=37.5%, mult=0.929, blended=0.931",
-    "Regime WINTER: n=696, winrate=39.9%, seasonal=1.006",
-    "Regime NEUTRAL: n=1033, winrate=36.8%, seasonal=0.998"
+    "Completed T+5: 1769",
+    "Baseline WinRate: 37.3%",
+    "Average T+5: -1.08%",
+    "market: good: n=1063, winrate=35.9%, baseline=37.3%, mult=0.994, blended=0.992",
+    "action: good: n=1759, winrate=37.4%, baseline=37.3%, mult=1.0, blended=0.999",
+    "storm: good: n=740, winrate=34.9%, baseline=37.3%, mult=0.989, blended=0.991",
+    "evo: good: n=1270, winrate=36.5%, baseline=37.3%, mult=0.996, blended=0.996",
+    "zone: good: n=1608, winrate=37.1%, baseline=37.3%, mult=0.999, blended=0.999",
+    "obv: good: n=1769, winrate=37.3%, baseline=37.3%, mult=1.0, blended=1.0",
+    "dist_penalty: risk: n=31, winrate=48.4%, baseline=37.3%, mult=0.928, blended=0.93",
+    "Regime WINTER: n=706, winrate=39.4%, seasonal=1.005",
+    "Regime NEUTRAL: n=1033, winrate=36.8%, seasonal=0.999"
   ],
-  "avg_t5_return": -1.067
+  "avg_t5_return": -1.082
 }
