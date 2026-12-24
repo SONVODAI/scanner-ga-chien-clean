@@ -35,7 +35,7 @@
           "adverse_close_path_average_pct": -5.9651,
           "adverse_close_path_worst_pct": -37.045,
           "adverse_sample": 368,
-          "average_return_pct": -4.2065,
+          "average_return_pct": -4.2069,
           "discontinuity": 2,
           "downside_p10_pct": -11.5196,
           "downside_p25_pct": -7.5407,
@@ -172,7 +172,7 @@
           "adverse_close_path_average_pct": -0.3734,
           "adverse_close_path_worst_pct": -49.4737,
           "adverse_sample": 2953,
-          "average_return_pct": -0.3465,
+          "average_return_pct": -0.3466,
           "discontinuity": 2,
           "downside_p10_pct": -2.5,
           "downside_p25_pct": -1.3873,
@@ -224,7 +224,7 @@
           "adverse_close_path_average_pct": -6.4551,
           "adverse_close_path_worst_pct": -51.8625,
           "adverse_sample": 1372,
-          "average_return_pct": -2.8157,
+          "average_return_pct": -2.8158,
           "discontinuity": 17,
           "downside_p10_pct": -9.7791,
           "downside_p25_pct": -6.6667,
@@ -250,7 +250,7 @@
           "adverse_close_path_average_pct": -8.3313,
           "adverse_close_path_worst_pct": -52.8752,
           "adverse_sample": 784,
-          "average_return_pct": -4.1137,
+          "average_return_pct": -4.1139,
           "discontinuity": 12,
           "downside_p10_pct": -12.1905,
           "downside_p25_pct": -8.0709,
@@ -276,7 +276,7 @@
           "adverse_close_path_average_pct": -1.8971,
           "adverse_close_path_worst_pct": -49.4737,
           "adverse_sample": 2724,
-          "average_return_pct": -0.8415,
+          "average_return_pct": -0.8416,
           "discontinuity": 6,
           "downside_p10_pct": -4.5455,
           "downside_p25_pct": -2.6095,
@@ -628,7 +628,7 @@
           "adverse_close_path_average_pct": -3.3869,
           "adverse_close_path_worst_pct": -15.6566,
           "adverse_sample": 289,
-          "average_return_pct": -2.3037,
+          "average_return_pct": -2.3043,
           "discontinuity": 0,
           "downside_p10_pct": -6.9565,
           "downside_p25_pct": -4.5074,
@@ -686,7 +686,7 @@
     "2026-12-22",
     "2026-12-23"
   ],
-  "content_sha256": "211de17b5ef6fc8b8573ccb272ed6c345a9fb6da3cf5153abb8aae6adf170922",
+  "content_sha256": "be49ab4938e61c47cf2917dff2d36df073bff405d11fa7c22c83d36fc36494e0",
   "delayed_sessions_excluded": [],
   "delayed_sessions_included": [
     "2026-11-16"
@@ -62744,7 +62744,7 @@
           "adverse_close_path_pct": -13.2007,
           "adverse_status": "DAILY_CLOSE_PATH",
           "included_in_primary": true,
-          "return_pct": -8.318264,
+          "return_pct": -8.499096,
           "status": "APPROX_AVAILABLE"
         },
         "T+3": {
@@ -98947,7 +98947,7 @@
           "adverse_close_path_pct": -16.3763,
           "adverse_status": "DAILY_CLOSE_PATH",
           "included_in_primary": true,
-          "return_pct": -11.672474,
+          "return_pct": -11.84669,
           "status": "APPROX_AVAILABLE"
         },
         "T+20": {
@@ -135150,7 +135150,7 @@
           "adverse_close_path_pct": -15.937,
           "adverse_status": "DAILY_CLOSE_PATH",
           "included_in_primary": true,
-          "return_pct": -11.208406,
+          "return_pct": -11.383538,
           "status": "APPROX_AVAILABLE"
         },
         "T+15": {
@@ -171388,7 +171388,7 @@
           "adverse_close_path_pct": -12.5683,
           "adverse_status": "DAILY_CLOSE_PATH",
           "included_in_primary": true,
-          "return_pct": -7.650273,
+          "return_pct": -7.832423,
           "status": "APPROX_AVAILABLE"
         }
       },
@@ -185865,7 +185865,7 @@
           "adverse_close_path_pct": -5.6974,
           "adverse_status": "DAILY_CLOSE_PATH",
           "included_in_primary": true,
-          "return_pct": -0.392927,
+          "return_pct": -0.589391,
           "status": "APPROX_AVAILABLE"
         },
         "T+5": {
@@ -200318,10 +200318,10 @@
       "classification": "SELL",
       "horizons": {
         "T+1": {
-          "adverse_close_path_pct": -2.5,
+          "adverse_close_path_pct": -2.6923,
           "adverse_status": "DAILY_CLOSE_PATH",
           "included_in_primary": true,
-          "return_pct": -2.5,
+          "return_pct": -2.692308,
           "status": "APPROX_AVAILABLE"
         },
         "T+10": {
