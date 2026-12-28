@@ -4,9 +4,9 @@
   "trade_date": "2026-12-28",
   "input_rows": 142,
   "valid_rows": 142,
-  "observations_added": 142,
-  "observations_updated": 0,
-  "outcomes_added": 426,
+  "observations_added": 0,
+  "observations_updated": 142,
+  "outcomes_added": 0,
   "knowledge_rows": 18189,
   "lifecycle_rows": 13493,
   "continuation_rows": 6181,
@@ -20,7 +20,7 @@
   "github_sync": "GITHUB_PARTIAL",
   "skipped_reason": null,
   "error": null,
-  "last_run_at": "2026-12-28T14:05:57Z",
+  "last_run_at": "2026-12-28T14:21:55Z",
   "brain_generation": "GEN3_EXPERIENCE",
   "feature_version": "DECISION_CONTEXT_V1"
 }
