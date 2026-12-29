@@ -9,22 +9,191 @@
     "detail": "The 1055-row research panel file is not in the repository.",
     "status": "UNAVAILABLE"
   },
-  "identity_count": 1545,
+  "identity_count": 1546,
   "link_count": 131,
   "schema": "v2_research_row_store_manifest.v1",
   "schema_records": "v2_research_row_store.v1",
   "sidecar": {
-    "admission": [],
+    "admission": [
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|d9f56634f0cd7a58",
+        "reason": null,
+        "symbol": "ACV"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|f826ef5dfcf08459",
+        "reason": null,
+        "symbol": "AGR"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|a9e213ef8b826bbe",
+        "reason": null,
+        "symbol": "BVH"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|456d0dd0e13f6957",
+        "reason": null,
+        "symbol": "C4G"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|0c1b6dc77fbd356c",
+        "reason": null,
+        "symbol": "DGW"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|a34039a08f8290bd",
+        "reason": null,
+        "symbol": "DPG"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|1d2e665ef2193312",
+        "reason": null,
+        "symbol": "DXG"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|b7ff08096599cfe9",
+        "reason": null,
+        "symbol": "HDC"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|803a38f4bd7fe735",
+        "reason": null,
+        "symbol": "HPG"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|c04b3cc878f716b8",
+        "reason": null,
+        "symbol": "KDH"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|1de880e2e7234bd9",
+        "reason": null,
+        "symbol": "MBS"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|edc40dc215cae9d8",
+        "reason": null,
+        "symbol": "NLG"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|6a83579ffc3767f6",
+        "reason": null,
+        "symbol": "PDR"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|8a8cc474fd75edb6",
+        "reason": null,
+        "symbol": "PHR"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|e6a8a40b4a221440",
+        "reason": null,
+        "symbol": "PVC"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|4112dddf7074a80b",
+        "reason": null,
+        "symbol": "PVS"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|ab1c9589e78ca74f",
+        "reason": null,
+        "symbol": "SSI"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|b9b8dfb0b01a2324",
+        "reason": null,
+        "symbol": "TCB"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|4dd5728bb7c76b5b",
+        "reason": null,
+        "symbol": "VCB"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|34570e30a7db6f62",
+        "reason": null,
+        "symbol": "VCI"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|44b61a0c28be76a5",
+        "reason": null,
+        "symbol": "VGI"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|c8e9beb80d02014a",
+        "reason": null,
+        "symbol": "VHM"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|f4c258b587d7fb24",
+        "reason": null,
+        "symbol": "VIX"
+      },
+      {
+        "candidate_first_seen_ts": "2026-12-28T14:07:33Z",
+        "classification": "EXISTING_OBSERVATION",
+        "identity_id": "sweet|695063788f499b8f",
+        "reason": null,
+        "symbol": "VPB"
+      }
+    ],
     "freeze_rows": 1192,
     "linked_current_rows": 0,
     "path": "research/live_candidate_v2_camera_sidecar/camera_sidecar.json",
-    "sha256": "9d2db67b709a09d7b6167d99a68ace187e7d3c52168bcf1dd5ed6e467cebb7e9",
+    "sha256": "495c2fc76e1ee9d67bdf6590bf24d99709d622810cec77db047710d0beb2fe03",
     "status": "PRESENT"
   },
   "sweetspot": {
     "path": "data/earning_learning/market_aware_sweetspot_observer_ledger.csv",
-    "rows": 353,
-    "sha256": "0d7615d8a9d6802372c38138b2d454157de9e2303cda6059cd9fca9ecf20db64",
+    "rows": 354,
+    "sha256": "b13e82fb0193f14cceae6f7a40425cc836da5a09836a25521545ddc5217a2c3c",
     "status": "PRESENT"
   },
   "t_plus_recomputed": false
