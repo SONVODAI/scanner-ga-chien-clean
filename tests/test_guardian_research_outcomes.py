@@ -8,6 +8,7 @@ from zoneinfo import ZoneInfo
 from research.guardian_research.close_job import run_guardian_close
 from research.guardian_research.contract import FORWARD_HORIZONS
 from research.guardian_research.outcomes import build_outcomes, delayed_admission_reason, refresh_outcomes
+from research.guardian_research.trading_calendar import trading_sessions_between
 from research.guardian_research.snapshot import (
     _digest,
     attach_session_witness,
@@ -216,9 +217,10 @@ def test_valid_delayed_enters_research_and_horizons_follow_trading_sessions(monk
     delayed_path = Path(second["path"])
     delayed_bytes = delayed_path.read_bytes()
     assert read_snapshot(delayed_path)["observation_origin"] == "DELAYED"
-    days = _weekdays("2026-11-13", 25)
+    days = trading_sessions_between("2026-11-13", "2026-12-18")
     assert days[1] == "2026-11-16"
     assert "2026-11-14" not in days and "2026-11-15" not in days
+    assert "2026-11-24" not in days
     prices = {("HPG", day): 100.0 + offset for offset, day in enumerate(days)}
     view = build_outcomes(research, _store(days, prices))
     assert view["delayed_sessions_included"] == ["2026-11-16"]
@@ -371,3 +373,71 @@ def test_freeze_hash_mismatch_excludes_delayed_without_rewriting_the_snapshot(mo
     assert snapshot.read_bytes() == before
     freeze.write_bytes(original)
     assert freeze.read_bytes() == original
+
+
+def test_exchange_holiday_is_not_counted_as_a_trading_session(tmp_path):
+    _seal(tmp_path, "2026-08-28", {"HPG": _observation("2026-08-28", 100, 90, 80)})
+    store = _store(
+        ["2026-08-28", "2026-09-03"],
+        {("HPG", "2026-08-28"): 100.0, ("HPG", "2026-09-03"): 104.0},
+    )
+    view = build_outcomes(tmp_path, store)
+    cell = view["rows"][0]["horizons"]["T+1"]
+    assert cell["status"] == "APPROX_AVAILABLE"
+    assert cell["return_pct"] == 4.0
+    assert view["rows"][0]["horizons"]["T+3"]["status"] == "NOT_YET_OBSERVED"
+    assert view["calendar_status"] == "INDEPENDENT_TRADING_SESSIONS"
+
+
+def test_missing_canonical_session_does_not_shift_the_horizon(tmp_path):
+    _seal(tmp_path, "2026-12-18", {"HPG": _observation("2026-12-18", 100, 90, 80)})
+    store = _store(
+        ["2026-12-18", "2026-12-21", "2026-12-22", "2026-12-23", "2026-12-24", "2026-12-28"],
+        {
+            ("HPG", "2026-12-18"): 100.0,
+            ("HPG", "2026-12-21"): 101.0,
+            ("HPG", "2026-12-22"): 102.0,
+            ("HPG", "2026-12-23"): 103.0,
+            ("HPG", "2026-12-24"): 104.0,
+            ("HPG", "2026-12-28"): 90.0,
+        },
+    )
+    view = build_outcomes(tmp_path, store)
+    cell = view["rows"][0]["horizons"]["T+5"]
+    assert cell["status"] == "TARGET_MISSING"
+    assert cell["return_pct"] is None
+    assert cell["included_in_primary"] is False
+    assert view["rows"][0]["horizons"]["T+5"]["adverse_status"] == "PATH_INCOMPLETE"
+    later = view["rows"][0]["horizons"]["T+3"]
+    assert later["status"] == "APPROX_AVAILABLE"
+    assert later["return_pct"] == 3.0
+
+
+def test_halted_symbol_stays_target_missing_on_the_true_session(tmp_path):
+    _seal(tmp_path, "2026-12-23", {"BVS": _observation("2026-12-23", 20, 19, 18)})
+    store = _store(
+        ["2026-12-23", "2026-12-24", "2026-12-25", "2026-12-28"],
+        {
+            ("BVS", "2026-12-23"): 20.0,
+            ("BVS", "2026-12-28"): 18.0,
+        },
+    )
+    view = build_outcomes(tmp_path, store)
+    first = view["rows"][0]["horizons"]["T+1"]
+    third = view["rows"][0]["horizons"]["T+3"]
+    assert first["status"] == "TARGET_MISSING"
+    assert first["return_pct"] is None
+    assert third["status"] == "APPROX_AVAILABLE"
+    assert third["return_pct"] == -10.0
+
+
+def test_horizon_beyond_as_of_stays_not_yet_observed(tmp_path):
+    _seal(tmp_path, "2026-12-29", {"HPG": _observation("2026-12-29", 100, 90, 80)})
+    store = _store(
+        ["2026-12-29"],
+        {("HPG", "2026-12-29"): 100.0},
+    )
+    view = build_outcomes(tmp_path, store)
+    cell = view["rows"][0]["horizons"]["T+1"]
+    assert cell["status"] == "NOT_YET_OBSERVED"
+    assert cell["return_pct"] is None

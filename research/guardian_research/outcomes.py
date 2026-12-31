@@ -23,6 +23,7 @@ from research.approximate_returns.reference import index_store
 from research.approximate_returns.report import _performance
 from research.guardian_research.contract import FORWARD_CALENDAR, FORWARD_HORIZONS, FORWARD_OUTCOMES
 from research.guardian_research.forward import measure_snapshot
+from research.guardian_research.trading_calendar import overlay_independent_calendar
 from research.guardian_research.freeze_witness import (
     HASH_FIELDS,
     PROVENANCE,
@@ -88,7 +89,7 @@ def build_outcomes(root: Path, store: dict | None, freeze_path: Path | None = No
     measured = bool(admitted) and accepted is not None
     rows = []
     if measured:
-        lookup = index_store(accepted)
+        lookup = index_store(overlay_independent_calendar(accepted))
         for document in admitted:
             view = measure_snapshot(document, accepted)
             by_symbol = {row.get("symbol"): row for row in document.get("rows") or []}
@@ -130,7 +131,7 @@ def build_outcomes(root: Path, store: dict | None, freeze_path: Path | None = No
         "measured": measured,
         "evidence_status": evidence,
         "calendar": FORWARD_CALENDAR,
-        "calendar_status": "REFERENCE_STORE" if measured else "UNAVAILABLE",
+        "calendar_status": "INDEPENDENT_TRADING_SESSIONS" if measured else "UNAVAILABLE",
         "sealed_sessions": [_session_fact(doc) for doc in documents],
         "contemporaneous_sessions": [doc.get("session") for doc in contemporaneous],
         "delayed_sessions_included": delayed_included,
@@ -468,7 +469,7 @@ def _statement(measured: bool, evidence: str) -> str:
         return (
             "Returns use the approximate last 5-minute close on both ends. "
             "They are not official closes and not execution P&L. "
-            "T+n follows the reference store's verified trading sessions. "
+            "T+n follows the HOSE/HNX trading calendar, including sessions whose canonical bars are absent. "
             "Each sealed session is one observation; overlapping symbols are not independent samples. "
             "A horizon with no primary sample is insufficient evidence. "
             "Adverse movement is the worst close-to-close change through that horizon, not an intraday drawdown."

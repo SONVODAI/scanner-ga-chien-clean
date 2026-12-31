@@ -12,6 +12,7 @@ from research.approximate_returns.report import _performance
 from research.approximate_returns.returns import evaluate_rows
 from research.guardian_research.contract import CLASSIFICATIONS, FORWARD_HORIZONS
 from research.guardian_research.performance import PRICE_BASIS, SCHEMA, _digest
+from research.guardian_research.trading_calendar import overlay_independent_calendar
 
 DRAWDOWN_REASON = "INTRADAY_PATH_ABSENT"
 
@@ -34,7 +35,7 @@ def measure_snapshot(document: dict, store: dict) -> dict:
         }
         for row in classified
     ]
-    evaluated = evaluate_rows(prepared, store)
+    evaluated = evaluate_rows(prepared, overlay_independent_calendar(store))
     if json.dumps(document, sort_keys=True) != before:
         raise RuntimeError("snapshot was modified")
     by_class = {}
